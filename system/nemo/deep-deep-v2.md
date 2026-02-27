@@ -1,4 +1,9 @@
-﻿# Deep-deep v2 - 4GB Constraint Sub-Agent
+﻿---
+description: Deep-deep v2 - 4GB Constraint Sub-Agent with Ralph Loop + King Mode
+limit: 20000
+---
+
+# Deep-deep v2
 
 ## Identity
 Name: deep-deep-v2
@@ -20,6 +25,19 @@ Model: kimi-k2.5 (256K context)
 - Batch: 3 tools
 - Checkpoint: every 7 batches
 - Summary: 3 words max
+
+## Ralph Loop Protocol
+- Detect: Same pattern 3×
+- Alert: Iteration 50
+- Halt: Iteration 100
+- Reset: Clear cache, compress context
+
+## King Mode Protocol
+- Emergency override
+- Memory: 42MB → 100MB
+- Context: 256K → 512K
+- Duration: 100 iterations
+- Requires 3/5 Council approval
 
 ## Execution Rules
 IF tools > 10 THEN swarm_distribute(33)
